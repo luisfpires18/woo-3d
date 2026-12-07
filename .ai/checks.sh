@@ -1,9 +1,8 @@
 #!/usr/bin/env bash
-# Pre-push gate for this repository. scripts/gate.py runs the integration
-# branch's copy of this file inside the task's worktree, so a branch cannot
-# weaken its own checks. Fast, deterministic, non-interactive; no full build.
+# Project checks. The ai-workflow runner runs this on the PR branch before merge.
+# Fast, deterministic, non-interactive; no full build.
 # Engine-free: no UBT build, no editor launch, no automation tests (those need
-# Unreal; see docs/BUILD_RUNBOOK.md and the verification levels in .ai/PROJECT.md).
+# Unreal; see docs/BUILD_RUNBOOK.md and the verification levels in CLAUDE.md).
 set -euo pipefail
 
 py=$(command -v python || command -v python3 || command -v py || true)

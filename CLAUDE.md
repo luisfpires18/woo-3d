@@ -3,7 +3,7 @@
 Weapons of Order (WOO): single-player RPG on Unreal Engine 5.8.4. Public repo `luisfpires18/woo-3d`. Integration branch `master`; one feature branch per approved Issue (convention `woo-<id>-<slug>`); no `main` or `dev`. No CI: build and test locally. Decisions are in `docs/DECISIONS.md`.
 
 ## Commands and tools
-- Pre-push gate: `.ai/checks.sh` (run by `scripts/gate.py`). It needs `python` (or `py`) and Windows PowerShell on PATH. It does not need Unreal.
+- Pre-push gate: `.ai/checks.sh`. It needs `python` (or `py`) and Windows PowerShell on PATH. It does not need Unreal.
 - Editor build and launch-check scripts, and fresh-checkout troubleshooting: `docs/BUILD_RUNBOOK.md`.
 - Automation tool: `Engine/Build/BatchFiles/RunUAT.bat`. Engine Python: `Engine/Binaries/ThirdParty/Python3/Win64/python.exe` (`PythonScriptPlugin` is under `Plugins/Experimental`). Neither has been run yet.
 - Engine: UE 5.8.4 (`Build.version` 5.8.4, CL 58902052, `++UE5+Release-5.8`).

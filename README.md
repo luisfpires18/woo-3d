@@ -36,7 +36,7 @@ Build and launch steps: pending (WOO-002, #35).
 ## Source-control rules
 
 - `.uasset`, `.umap` and source art (`.fbx`, `.obj`, `.blend`, `.psd`, `.tga`, `.exr`, `.hdr`, `.wav`, `.ogg`) go to Git LFS anywhere in the tree.
-- `.png`, `.jpg` and `.mp4` go to LFS only under `Content/` or `SourceArt/`. Evidence screenshots and video are not committed; they go to release assets ([`.ai/STORAGE.md`](.ai/STORAGE.md)).
+- `.png`, `.jpg` and `.mp4` go to LFS only under `Content/` or `SourceArt/`. Evidence screenshots and video are not committed; they go to release assets.
 - `.vsconfig` is committed. Unreal regenerates it from the engine's `Windows_SDK.json`, so it only changes with an engine upgrade. Generating project files under VS 2022 rewrites it with 14.44 components; discard that change and keep the VS 2026 version.
 - Ignored: `Binaries/`, `Intermediate/`, `Saved/`, `DerivedDataCache/`, generated solutions (`*.sln`, `*.slnx`), IDE folders, build outputs and local credential files.
 
@@ -54,8 +54,3 @@ Development follows an issue-driven workflow: planning, implementation on a feat
 | Document | Purpose |
 |---|---|
 | [CLAUDE.md](CLAUDE.md) | Claude Code entry point |
-| [luisfpires18/ai-workflow](https://github.com/luisfpires18/ai-workflow) | Shared lifecycle, authorization and Codex review |
-| [.ai/STATE.md](.ai/STATE.md) | Current task pointers |
-| [.ai/DECISIONS.md](.ai/DECISIONS.md) | Confirmed, proposed and deferred decisions |
-| [.ai/MEDIA.md](.ai/MEDIA.md) | Screenshot and video evidence |
-| [.ai/STORAGE.md](.ai/STORAGE.md) | Evidence storage and retention |

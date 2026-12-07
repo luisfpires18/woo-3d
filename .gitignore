@@ -29,7 +29,7 @@ Plugins/*/Intermediate/
 /Packaged/
 /Archive/
 
-# Local evidence workspace (evidence goes to release assets, see .ai/STORAGE.md)
+# Local evidence workspace (evidence goes to release assets)
 /Evidence/
 
 # OS
