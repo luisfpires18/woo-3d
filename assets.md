@@ -1,6 +1,6 @@
 # Assets
 
-One row per asset. See `modules/assets.md` in luisfpires18/ai-workflow. Full records (zip and file SHA-256): [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md).
+One row per asset. Full records (zip and file SHA-256): [THIRD_PARTY_ASSETS.md](THIRD_PARTY_ASSETS.md).
 
 | Name | Source | Processing | Licence | Issue |
 |------|--------|------------|---------|-------|
